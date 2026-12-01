@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.truezilabs.mybiglist.dev",
+      "sha256_cert_fingerprints": [
+        "76:64:AF:D4:CB:3E:AA:49:8D:03:BD:67:05:B0:D0:C4:F9:DE:DE:5C:CC:A7:72:50:3E:B7:B5:71:90:8D:B9:17"
+      ]
+    }
+  }
+]
