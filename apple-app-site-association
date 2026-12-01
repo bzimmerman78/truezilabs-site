@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "9GFSGT7RJ8.com.truezilabs.mybiglist.dev"
+        ],
+        "components": [
+          {
+            "/": "/auth/callback-dev"
+          }
+        ]
+      }
+    ]
+  }
+}
