@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-/iK8M+yZmDp9i1E+u+vnJ7yatfpO/OdoLkAh9DTR1zc='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Join a group · MyBigList</title>
+<style>
+:root { color-scheme: light dark; --text: #1d2420; --bg: #fbfaf7; --accent: #2f5d50; --card: #f1eee6; }
+@media (prefers-color-scheme: dark) { :root { --text: #e8ece9; --bg: #111612; --accent: #8fc3b2; --card: #1b221d; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 32rem; margin: 0 auto; padding: 3rem 1rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; color: var(--accent); text-align: center; }
+#code-box { text-align: center; background: var(--card); border-radius: 12px; padding: 1rem; margin: 1.5rem 0; }
+#code-box[hidden] { display: none; }
+#code-label { margin: 0; font-size: 0.95rem; }
+#code { display: block; font: 600 2rem/1.3 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.08em; overflow-wrap: anywhere; color: var(--accent); }
+ol { padding-left: 1.4rem; }
+.note { font-size: 0.95rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>You are invited to join a group on MyBigList</h1>
+<div id="code-box" hidden>
+<p id="code-label">Your invite code</p>
+<strong id="code"></strong>
+</div>
+<ol>
+<li>Open MyBigList.</li>
+<li>Go to the Events tab.</li>
+<li>Tap Create or join.</li>
+<li>Tap Join with invite code and enter the code from your invite.</li>
+</ol>
+<p class="note">MyBigList is in a private beta. If you do not have the app yet, ask whoever sent you this invite for the beta link.</p>
+</main>
+<script>(function () {
+  var hash = location.hash.slice(1);
+  try { decodeURIComponent(hash); } catch (e) { return; }
+  var found = [];
+  hash.split('&').forEach(function (part) {
+    var at = part.indexOf('=');
+    if ((at < 0 ? part : part.slice(0, at)) === 'code') found.push(at < 0 ? '' : part.slice(at + 1));
+  });
+  if (found.length !== 1) return;
+  var code;
+  try { code = decodeURIComponent(found[0]); } catch (e) { return; }
+  if (!/^[A-Za-z0-9]{6,32}$/.test(code)) return;
+  document.getElementById('code').textContent = code;
+  document.getElementById('code-box').hidden = false;
+})();</script>
+</body>
+</html>
