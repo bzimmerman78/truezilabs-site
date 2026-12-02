@@ -5,6 +5,18 @@
     ],
     "target": {
       "namespace": "android_app",
+      "package_name": "com.truezilabs.mybiglist",
+      "sha256_cert_fingerprints": [
+        "B2:A1:8B:D6:0F:ED:01:FB:9E:8D:D9:E4:A3:87:83:D6:35:21:19:A7:2D:3A:A7:D9:1F:B6:28:5D:69:4A:42:9D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
       "package_name": "com.truezilabs.mybiglist.dev",
       "sha256_cert_fingerprints": [
         "76:64:AF:D4:CB:3E:AA:49:8D:03:BD:67:05:B0:D0:C4:F9:DE:DE:5C:CC:A7:72:50:3E:B7:B5:71:90:8D:B9:17"

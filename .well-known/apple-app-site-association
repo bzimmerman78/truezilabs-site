@@ -10,6 +10,19 @@
             "/": "/auth/callback-dev"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "9GFSGT7RJ8.com.truezilabs.mybiglist"
+        ],
+        "components": [
+          {
+            "/": "/auth/callback"
+          },
+          {
+            "/": "/mybiglist/join"
+          }
+        ]
       }
     ]
   }
