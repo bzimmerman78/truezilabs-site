@@ -21,10 +21,10 @@ h1 { font-size: 2rem; line-height: 1.2; } h2 { font-size: 1.3rem; margin-top: 2r
 <p>MyBigList helps families and friends plan gifts together without spoiling surprises. This policy explains what information MyBigList handles, why, who can see it, and the choices you have. MyBigList is operated by Truezi Labs (&quot;we&quot;, &quot;us&quot;).</p>
 <h2>The short version</h2>
 <ul>
-<li>We collect what you put into MyBigList and what is needed to sign you in. Nothing else.</li>
+<li>We collect what you put into MyBigList and what is needed to sign you in, plus technical details the app sends Expo to deliver updates (see Service providers). Nothing else.</li>
 <li>Your private gift planning (what you bought, what you paid, your budgets, where you hid things) is visible only to you.</li>
 <li>We don't sell your information, show ads, or track you across other apps or websites.</li>
-<li>We use a small number of service providers to run MyBigList, named below: Supabase for sign-in, data storage and our emails, Render for our server, and Resend to deliver our sign-up, password-reset and account-deletion emails. If you choose to sign in with Apple or Google, they confirm who you are to us.</li>
+<li>We use a small number of service providers to run MyBigList, named below: Supabase for sign-in, data storage and our emails, Render for our server, and Resend to deliver our sign-up, password-reset and account-deletion emails, and Expo to deliver app updates. If you choose to sign in with Apple or Google, they confirm who you are to us.</li>
 <li>You can delete your account in the app at any time, under Your profile → Delete account.</li>
 </ul>
 <h2>Information you give us</h2>
@@ -70,6 +70,7 @@ h1 { font-size: 2rem; line-height: 1.2; } h2 { font-size: 1.3rem; margin-top: 2r
 <li><strong>Supabase:</strong> sign-in, email verification codes, and the database where MyBigList data is stored.</li>
 <li><strong>Render:</strong> runs the MyBigList server that the app talks to.</li>
 <li><strong>Resend:</strong> an email delivery provider for the emails MyBigList sends when you sign up (a verification code) and when you reset your password. These emails contain your email address and a code. Supabase sends these emails, and Resend delivers them for Supabase. Resend also delivers the one-time code we email you if you delete an account that uses Sign in with Apple and choose to confirm by email instead (see &quot;Deleting your account&quot;).</li>
+<li><strong>Expo:</strong> delivers updates to the app. Each time the installed app starts on iPhone or Android it asks Expo for an update, sending technical details such as your device's operating system, the app's version and a random identifier for this installation; Expo also sees your IP address. If the app crashes while starting, the next request can include a short piece of the error message. We don't intend error messages to contain your information, but in rare cases they could.</li>
 <li><strong>Apple and Google, as your sign-in choice:</strong> if you choose Sign in with Apple or Google, that company confirms who you are, under its own privacy policy. We don't use them for advertising and we don't send them what you plan in MyBigList.</li>
 </ul>
 <p>Apple and Google also distribute the app through their stores under their own privacy policies.</p>
@@ -85,7 +86,7 @@ h1 { font-size: 2rem; line-height: 1.2; } h2 { font-size: 1.3rem; margin-top: 2r
 <ul>
 <li>deletes your sign-in and profile;</li>
 <li>deletes your private planning: claims, purchases, prices paid, package labels, notes, places, budgets, targets, watches and alerts;</li>
-<li>deletes items you added, except wishlist items another member is already shopping for, which stay on the list without your name so their plans aren't lost;</li>
+<li>deletes items you added, except wishlist items another member is already shopping for, which stay on the list, without showing that you added them, so their plans aren't lost;</li>
 <li>deletes groups where you are the only member, and your private shopping list;</li>
 <li>for events limited to chosen members where you were the only one left who could see them: keeps the event, archived and read-only and without your name, and gives it back to a remaining group owner only if that owner was among the people who could see it before it was archived (checked after any ownership hand-over below); otherwise deletes it when no one else has anything on it, and keeps it archived, seen by no one, when other members have items, claims, purchases or budgets there;</li>
 <li>in shared groups, removes you from the group and, if you were its owner, makes the longest-standing remaining member the owner, but only if no other owner remains;</li>
